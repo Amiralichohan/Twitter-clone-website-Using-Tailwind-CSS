@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Clone</title>
+    <link rel="stylesheet" href="src/output.css">
+
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    </head>
+
+
+</head>
+
+<body class="bg-black text-white">
+    <div class="container flex mx-auto max-w-7xl h-screen ">
+
+        <div class="first w-1/2 justify-center  ">
+            <div class="logo invert px-7">
+                <svg viewBox="0 0 24 24" aria-hidden="true"
+                    class="w-10 py-6  r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk ">
+                    <g>
+                        <path
+                            d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                        </path>
+                    </g>
+                </svg>
+            </div>
+            <div class="sidebar flex flex-col ">
+                <ul class=" flex flex-col text-xl space-y-4 px-6">
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            home
+                        </span> Home
+                    </li>
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            search
+                        </span> Explore
+                    </li>
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            notifications
+                        </span> Notification
+                    </li>
+
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            add
+                        </span> follow
+                    </li>
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <svg viewBox="0 0 33 32" aria-hidden="true"
+                            class=" invert w-6  r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e">
+                            <g>
+                                <path
+                                    d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466">
+                                </path>
+                            </g>
+                        </svg> Chat
+                    </li>
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            person_add
+                        </span> Profile
+                    </li>
+                    <li
+                        class="flex justify-Start items-center gap-3  hover:bg-gray-800 rounded-full  w-fit cursor-pointer px-2 py-2">
+                        <span class="material-symbols-outlined">
+                            list
+                        </span> More
+                    </li>
+                    <button class="w-40 bg-blue-500 text-white rounded-full py-2 px-4  hover:bg-blue-600">Post</button>
+            </div>
+
+        </div>
+        <div class="second  w-full border-[0.5px]  border-x-gray-700 border-y-black overflow-y-scroll">
+            <div class="top flex  p-3 relative border-b border-gray-700 m-4">
+                <div class="absolute w-20 h-1 rounded-full bg-blue-600 bottom-1 left-[12%]"></div>
+                <div class="left flex justify-center  w-[40%] text-lg hover:bg-gray-600 rounded-xl"> For you</div>
+                <div class="right flex justify-center w-[40%] text-lg hover:bg-gray-600 rounded-xl"> Following</div>
+                <div class="setting  py-1 px-2 absolute right-4 top-3 hover:bg-gray-800 rounded-full cursor-pointer">
+                    <span class="material-symbols-outlined w-1/2">
+                        settings
+                    </span>
+                </div>
+            </div>
+            <div class="whatshap flex gap-2">
+                <div class="img">
+                    <img class="rounded-full w-12 h-17 mx-5"
+                        src="https://pbs.twimg.com/profile_images/2003468660829253632/ueV_p-GE_x96.jpg" alt="Amir Alee">
+                </div>
+                <div>
+                    <input type="text" placeholder="What's happening?"
+                        class="bg-black px-1 py-2 w-full outline-none text-xl">
+                </div>
+            </div>
+            <div class="text-center flex items-center gap-1 text-sm text-gray-400 mx-[22%] ">
+                <span class="material-symbols-outlined text-blue-500 cursor-pointer">
+                    globe
+                </span>
+                <span class="text-blue-500">Everyone can reply</span>
+            </div>
+            <div class="w-[80%] bg-gray-700 h-[0.5px] mx-8 my-2"></div>
+            <div class="icons my-3">
+                <ul class="flex justify-between mx-8 text-blue-500">
+                    <li class="hover:bg-gray-800 rounded-full p-2 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            image
+                        </span>
+                    </li>
+                    <li class="hover:bg-gray-800 rounded-full p-2 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            gif
+                        </span>
+                    </li>
+                    <li class="hover:bg-gray-800 rounded-full p-2 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            poll
+                        </span>
+                    </li>
+                    <li class="hover:bg-gray-800 rounded-full p-2 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            sentiment_satisfied
+                        </span>
+                    </li>
+                    <li class="hover:bg-gray-800 rounded-full p-2 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            calendar_today
+                        </span>
+                    </li>
+                    <button
+                        class="bg-blue-500 text-white rounded-full py-1 px-8 hover:bg-blue-600 ml-auto">Tweet</button>
+                </ul>
+            </div>
+            <hr>
+            <div class="posts flex-col">
+
+                <div class="post flex gap-2 my-4">
+                    <div class="image ">
+                        <img class="rounded-full w-12 h-17 mx-5 my-3"
+                            src="https://pbs.twimg.com/profile_images/2003468660829253632/ueV_p-GE_x96.jpg" alt="">
+                    </div>
+                    <div class="content my-5">
+                        <span class="text-gray-400 text-sm">
+                            <b class="text-white">Amir Ali Chohan</b> @AmirAliChohan · Jun 12
+                        </span>
+                    </div>
+
+                </div>
+                <div class="image ">
+                    <img class="my-2 mx-6 rounded-xl "
+                        src="https://pbs.twimg.com/media/G9CBpADWwAEyp7f?format=jpg&name=small" alt="">
+                </div>
+                <div class="icons flex justify-around items-center">
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            chat_bubble
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            share
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            bar_chart
+                        </span>1k
+                    </div>
+
+                    
+                </div>
+
+            </div>
+
+            <div class="w-[100%] bg-gray-700 h-[0.5px] mx-8 my-2"></div>
+
+            <div class="posts flex-col">
+
+                <div class="post flex gap-2 my-4">
+                    <div class="image ">
+                        <img class="rounded-full w-12 h-17 mx-5 my-3"
+                            src="https://pbs.twimg.com/media/G6xdtHKa0AIEgq5?format=jpg&name=small" alt="">
+                    </div>
+                    <div class="content my-5">
+                        <span class="text-gray-400 text-sm">
+                            <b class="text-white">Amir Ali Chohan</b> @AmirAliChohan · Jun 12
+                        </span>
+                    </div>
+
+                </div>
+                <div class="image ">
+                    <img class="my-2 mx-6 rounded-xl "
+                        src="https://pbs.twimg.com/media/G6xdtHKa0AIEgq5?format=jpg&name=small" alt="">
+                </div>
+                <div class="icons flex justify-around items-center">
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            chat_bubble
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            share
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            bar_chart
+                        </span>1k
+                    </div>
+
+                    
+                </div>
+
+            </div>
+
+            <div class="w-[100%] bg-gray-700 h-[0.5px] mx-8 my-2"></div>
+            
+            <div class="posts flex-col">
+
+                <div class="post flex gap-2 my-4">
+                    <div class="image ">
+                        <img class="rounded-full w-12 h-17 mx-5 my-3"
+                            src="https://pbs.twimg.com/media/G6xdtHKa0AIEgq5?format=jpg&name=small" alt="">
+                    </div>
+                    <div class="content my-5">
+                        <span class="text-gray-400 text-sm">
+                            <b class="text-white">Amir Ali Chohan</b> @AmirAliChohan · Jun 12
+                        </span>
+                    </div>
+
+                </div>
+                <div class="image ">
+                    <img class="my-2 mx-6 rounded-xl "
+                        src="https://pbs.twimg.com/media/G6xdtHKa0AIEgq5?format=jpg&name=small" alt="">
+                </div>
+                <div class="icons flex justify-around items-center">
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            chat_bubble
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            share
+                        </span>1k
+                    </div>
+                    <div class="icon flex justify-around items-center text-gray-400 mx-2 my-3 hover:text-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined">
+                            bar_chart
+                        </span>1k
+                    </div>
+
+                    
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="third w-[70%] px-4">
+            <div class="search">
+                <input type="text" placeholder="Search Twitter"
+                    class="bg-gray-800 rounded-full px-4 py-2 w-3/4 mt-4 mx-auto block  focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div class="whats m-3 rounded-2xl bg-gray-900 p-3">
+                <h1 class="text-xl font-bold px-3">Whats Happening</h1>
+                <div class="items m-3 hover:bg-gray-800 rounded-xl p-3 cursor-pointer hover:rounded-md">
+                    <div class="text-gray-400 text-sm">Trending in Pakistan</div>
+                    <div class="font-bold">Amir Ali Chohan</div>
+                    <div class="text-gray-400 text-sm">40.4k posts</div>
+                </div>
+                <div class="items m-3 hover:bg-gray-800 rounded-xl p-3 cursor-pointer hover:rounded-md">
+                    <div class="text-gray-400 text-sm">Trending in Pakistan</div>
+                    <div class="font-bold">Amir Ali Chohan</div>
+                    <div class="text-gray-400 text-sm">40.4k posts</div>
+                </div>
+                <div class="items m-3 hover:bg-gray-800 rounded-xl p-3 cursor-pointer hover:rounded-md">
+                    <div class="text-gray-400 text-sm">Trending in Pakistan</div>
+                    <div class="font-bold">Amir Ali Chohan</div>
+                    <div class="text-gray-400 text-sm">40.4k posts</div>
+                </div>
+            </div>
+            <div class="whats m-3 rounded-2xl bg-gray-900 p-3">
+                <h1 class="text-xl font-bold px-3">Who to Follow</h1>
+                <div class="items m-3 rounded-xl p-3 cursor-pointer hover:rounded-md space-y-3">
+                    <div class="font-bold hover:bg-gray-800 hover:rounded-xl cursor-pointer ">Amir Ali Chohan</div>
+                    <div class="font-bold hover:bg-gray-800  hover:rounded-xl cursor-pointer">Samir Ali</div>
+                    <div class="font-bold hover:bg-gray-800 hover:rounded-xl cursor-pointer ">Sameer</div>
+                    <div class="font-bold hover:bg-gray-800 hover:rounded-xl cursor-pointer ">Suhail</div>
+
+                </div>
+                <div class="m-3 p-3 text-blue-800 font-bold hover:bg-gray-800 cursor-pointer hover: rounded-lg">Show
+                    more</div>
+            </div>
+        </div>
+
+</body>
+
+</html>
